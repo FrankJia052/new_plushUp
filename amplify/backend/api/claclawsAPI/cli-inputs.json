@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "paths": {
+    "/v2/claclaws/{prop}": {
+      "name": "/v2/claclaws/{prop}",
+      "lambdaFunction": "claclawsBackend",
+      "permissions": {
+        "setting": "open"
+      }
+    }
+  }
+}

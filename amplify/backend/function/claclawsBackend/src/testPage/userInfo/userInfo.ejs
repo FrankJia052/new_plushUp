@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>  
+    <link rel="stylesheet" type="text/css" href="/login/login.css">  
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs2@0.0.2/qrcode.min.js"></script>
+    <script src="/login/login.js" defer></script>
+</head>
+<body>
+    <h1>User Information</h1>
+    <br>
+    <br>
+    <p>Nick Name: <%= user.nickname %></p>
+    <br>
+    <br>
+    <img src=<%= user.headimgurl %> alt="avatar">
+</body>
+</html>

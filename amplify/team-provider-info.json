@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-claclawsfullstack-dev-121511-authRole",
+      "UnauthRoleArn": "arn:aws:iam::064586828430:role/amplify-claclawsfullstack-dev-121511-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::064586828430:role/amplify-claclawsfullstack-dev-121511-authRole",
+      "Region": "ca-central-1",
+      "DeploymentBucketName": "amplify-claclawsfullstack-dev-121511-deployment",
+      "UnauthRoleName": "amplify-claclawsfullstack-dev-121511-unauthRole",
+      "StackName": "amplify-claclawsfullstack-dev-121511",
+      "StackId": "arn:aws:cloudformation:ca-central-1:064586828430:stack/amplify-claclawsfullstack-dev-121511/9055abe0-4819-11ee-b687-0ae9ab9c1322",
+      "AmplifyAppId": "d1jnfmbly8wchv"
+    },
+    "categories": {
+      "function": {
+        "claclawsBackend": {}
+      }
+    }
+  }
+}

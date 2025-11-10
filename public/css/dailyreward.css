@@ -1,0 +1,541 @@
+@font-face {
+    font-family: Inter;
+    src: url('../fonts/dailyrewardfonts/Inter.ttf');
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hidden {
+    display: none;
+}
+
+.dailyReward_Page {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(143deg, #2606A6 -0.6%, #9A0AB1 32.2%, #FF003D 90.38%);
+    display: flex;
+    flex-direction: column;
+    gap: 2.2rem;
+    padding-top: 6rem;
+    padding-bottom: 5rem;
+}
+
+.header {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    border-radius: 20px;
+    border: 7px solid #cdbdbd;
+    background: rgba(0, 0, 0, 0.19);
+    box-shadow: 10px 10px 0px 0px rgba(0, 0, 0, 0.55);
+    max-width: 100%;
+    font-family: Inter;
+    margin-inline: auto;
+    padding: 10px 20px;
+}
+
+.header-title {
+    font-size: 27px;
+    font-weight: 700;
+    margin: 0;
+    color: #fff;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+@media screen and (max-width:530px) {
+    .header {
+        width: fit-content;
+        padding: 12px 15px;
+    }
+
+    .header img {
+        width: 50px;
+    }
+
+    .header-title {
+        margin: 0;
+        height: fit-content;
+        font-size: 20px;
+        text-shadow: 0px 2px 2px rgba(0, 0, 0, 0.25);
+    }
+}
+
+.reward_box {
+    width: 1240px;
+    max-width: 95%;
+    margin-inline: auto;
+}
+
+
+.extra_reward_banner {
+    padding: 20px 0px;
+    display: flex;
+    border: 1px solid white;
+    border-radius: 10px 10px 0px 0px;
+}
+
+.extra_reward_left {
+    display: flex;
+    gap: 20px;
+    flex: 1;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.extra_reward_title {
+    color: #fff;
+    font-family: Inter;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.extra_reward_title p {
+    margin: 0;
+}
+
+.extra_reward_title .highlight {
+    color: #ff0;
+    font-weight: 700;
+}
+
+.extra_reward_right {
+    display: flex;
+    justify-content: center;
+    flex: 1;
+    gap: 1rem;
+    flex-wrap: nowrap;
+    display: flex;
+}
+
+/** Extra _reward_card */
+
+.main_extra_reward_box {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    /* background-color: red; */
+    justify-content: center;
+}
+
+.extra_reward_card {
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    align-items: center;
+}
+
+.extra_reward_card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.extra_reward_card>p {
+    gap: 0;
+    margin: 0;
+    color: #FFF;
+    text-align: center;
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.extra_reward_card>button {
+    color: #fff;
+    border-radius: 40px;
+    border: 1px solid #FFF;
+    background: #52029B;
+    font-size: 14px;
+    width: 100%;
+    padding: 4px 0px;
+}
+
+/** End =======> Extra _reward_card */
+
+/** Responsive Design for Extra Reward Banner */
+
+@media screen and (max-width:985px) {
+    .title_box {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .extra_reward_banner {
+        flex-direction: column;
+        gap: 1.7rem;
+    }
+
+    .extra_reward_left {
+        justify-content: center;
+    }
+
+    .title_box {
+        line-height: 33px;
+    }
+
+    .extra_reward_right {
+        /* justify-content: space-evenly; */
+        gap: 1.5rem;
+        /* justify-content: space-evenly; */
+    }
+
+}
+
+@media screen and (max-width:455px) {
+    .extra_reward_right {
+        justify-content: space-evenly;
+        gap: 4px;
+        row-gap: 20px;
+    }
+
+    .extra_reward_left .img-box {
+        display: flex;
+        justify-content: flex-end;
+        flex: 0.7;
+    }
+
+    .extra_reward_left .img-box .img {
+        width: 50px;
+    }
+
+    .extra_reward_left .extra_reward_title {
+        flex: 2;
+        text-align: left;
+        justify-content: center;
+        font-size: 16px;
+    }
+
+    .title_box {
+        line-height: 25px;
+        text-align: left;
+        margin-left: 0.6rem;
+    }
+}
+
+@media screen and (max-width:345px) {
+    .extra_reward_left {
+        gap: 6px;
+    }
+
+    .extra_reward_left .img-box {
+        justify-content: center;
+        flex: 0.5;
+    }
+
+    .extra_reward_left .img-box {
+        margin-left: 0.5rem;
+    }
+
+    .title_box {
+        font-size: calc(0.875em + 0.25 * (100vw - 10em) / 40);
+        line-height: 23px;
+        margin: 0;
+        text-align: left;
+
+    }
+
+}
+
+/** Daily Reward Block  */
+
+.daily-reward-block {
+    padding-block: 1rem;
+    border: 1px solid white;
+    border-top: none;
+}
+
+.daily_reward_box {
+    /* background-color: red; */
+    max-width: 94%;
+    margin-inline: auto;
+}
+
+.daily_reward_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    color: #fff;
+}
+
+
+.daily_reward_header span {
+    color: yellow;
+    font-weight: 800;
+    font-size: 32px;
+}
+
+.daily_reward_title p {
+    font-size: 24px;
+    margin: 0;
+}
+
+.daily_reward_title ul {
+    margin: 10px 0px 0 0;
+    padding-left: 15px;
+}
+
+.daily_reward_title li {
+    font-size: 16px;
+    list-style-type: disc;
+    list-style-position: outside;
+}
+
+.daily_reward_status {
+    font-size: 24px;
+}
+
+.daily_reward_status p {
+    margin: 0;
+}
+
+
+/** Responsive rules for daily reward title  */
+@media screen and (max-width:890px) {
+
+    .daily_reward_title {
+        width: 100%;
+        text-align: center;
+    }
+
+    .daily_reward_header {
+        gap: 23px;
+        gap: 0px;
+    }
+
+    .daily_reward_header li {
+        font-size: 12px;
+    }
+
+    .daily_reward_header span {
+        font-size: 34px;
+    }
+
+    .daily_reward_header {
+        flex-direction: column;
+    }
+
+    .daily_reward_status {
+        width: 100%;
+        text-align: center;
+        font-size: 18px;
+    }
+
+    .daily_reward_title p,
+    .daily_reward_status p {
+        line-height: 42px;
+    }
+
+
+}
+
+@media screen and (max-width:455px) {
+
+    .daily_reward_title p,
+    .daily_reward_status p {
+        font-size: 16px;
+    }
+}
+
+/** PRIZES SECTION */
+
+.prize-card {
+    width: 100%;
+    aspect-ratio: 1/1.35;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 10px;
+    border: 2px solid #AD7AE2;
+    background: #3C0E53;
+    pointer-events: none;
+}
+
+.prize-img-box {
+    margin-inline: auto;
+    padding-top: 12px;
+}
+
+.prize-img-box img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.prize_value {
+    color: white;
+    font-weight: 900;
+    font-size: 16px;
+    text-align: center;
+    margin: 0;
+}
+
+.prize_btn {
+    width: 80%;
+    margin-inline: auto;
+    padding: 5px 0;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    background-color: #fff;
+    color: #8700CA;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+
+.prize_btn .arrow-img {
+    width: 20px;
+    background-color: white;
+}
+
+
+/** PRIZES SECTION END */
+
+/** Daily Card Box  */
+
+.daily_card_box {
+    margin-top: 1.5rem;
+    margin-bottom: 0.9rem;
+    display: grid;
+    gap: 1em;
+    grid-template-columns: repeat(7, minmax(0, 155px));
+    justify-content: center;
+    /* transition: 0.5s; */
+}
+
+
+@media screen and (max-width:900px) {
+    .prize-card .img {
+        width: 90%;
+        margin: auto;
+    }
+
+}
+
+@media screen and (max-width:880px) {
+    .daily_card_box {
+        grid-template-columns: repeat(2, minmax(150px, 395px));
+        justify-content: space-evenly;
+        row-gap: 1rem;
+    }
+
+    .prize-card {
+        justify-content: space-evenly;
+        gap: 0px;
+    }
+
+    .prize_value {
+        font-size: 34px;
+    }
+
+    .prize_btn {
+        border-radius: 60px;
+        font-size: 26px;
+    }
+
+    .prize-img-box {
+        width: 100%;
+    }
+
+    .prize-card .img {
+        width: 70%;
+        height: auto;
+        padding: 5px;
+    }
+}
+
+/** Daily Card Box END  */
+
+/** Daily Reward Slider */
+
+.daily_reward_slider {
+    /* margin-top: 1.5rem; */
+    grid-column: 1/-1
+}
+
+.daily_reward_slider>:first-child {
+    cursor: pointer;
+    margin: auto;
+}
+
+
+/** Slider Arrow */
+.arrow {
+    transition: 1s;
+    padding: 1px;
+}
+
+.slider_arrow {
+    transform: rotate(-180deg);
+}
+
+.slider2 {
+    margin-top: 0px;
+    padding: 0px;
+    max-height: 0px;
+    overflow: hidden;
+    transition: max-height 0.4s;
+}
+
+/** End Slider Arrow */
+
+/** Daily Reward React Functionality */
+.greyscale {
+    filter: grayscale(100%);
+    pointer-events: none;
+}
+
+.animate {
+    pointer-events: auto;
+    animation-name: cardclick;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+}
+
+@keyframes cardclick {
+    0% {
+        scale: 1;
+    }
+
+    50% {
+        scale: 1.04;
+    }
+}
+
+.animate:hover {
+    cursor: pointer;
+    animation-play-state: paused;
+}
+
+/**  CSS SLIDER IN PRODUCT PAGE SLIDER BUTTONS  */
+
+ .swiper-button-next,.swiper-button-prev{
+    border: 1px solid rgba(255, 1, 247, 1);
+    padding: 30px;
+    border-radius: 50%;
+    background-color: linear-gradient(20deg, rgba(255, 1, 247, 1) 10%, rgba(118, 47, 254, 1) 91%);
+    background: -webkit-linear-gradient(rgba(255,1,247,1) 10%, rgba(118,47,254,1) 91%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+@media screen and (max-width:500px) {
+    .swiper-button-next,.swiper-button-prev{
+        border: none;
+        background-color: white;
+        padding: 25px;
+        background-color: white;
+        background:none;
+        -webkit-background-clip: border-box;
+        -webkit-text-fill-color: rgba(255,255,255,0.7);
+    }
+
+}
+
+/**  CSS SLIDER IN PRODUCT PAGE SLIDER BUTTONS -- END  */

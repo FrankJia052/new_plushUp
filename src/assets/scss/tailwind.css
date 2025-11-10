@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  input[type="number"]::-webkit-inner-spin-button,
+  input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+}
+
+::-moz-selection {
+  background: #C675FE !important;
+}
+
+::-webkit-selection {
+  background: #C675FE !important;
+}
+
+::selection {
+  background: #C675FE !important;
+}
+
+#nprogress .bar {
+  background: #C675FE !important;
+}
+
+#nprogress .spinner .spinner-icon {
+  display: none;
+  /* border-top-color: #C675FE !important; */
+  /* border-left-color: #C675FE !important; */
+}

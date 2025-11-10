@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>  
+    <link rel="stylesheet" type="text/css" href="/login/login.css">  
+    <script src="https://cdn.jsdelivr.net/npm/qrcodejs2@0.0.2/qrcode.min.js"></script>
+    <script src="/login/login.js" defer></script>
+</head>
+<body>
+    <form action="/doLogin" method="post">
+        user name: <input type="text" name="username"/>
+        <br>
+        <br>
+        password: <input type="password" name="password"/>
+        <br>
+        <br>
+        <input type="submit" value="submit"/>
+        <br>
+        <br>
+        <a href="https://wadxafb8vc.execute-api.ca-central-1.amazonaws.com/dev/v2/claclaws/test/auth">Authorize and Retrieve WeChat User Information</a>
+        <div id="qrcode"></div>
+        <div id="user-info"></div>
+    </form>
+</body>
+</html>
