@@ -115,7 +115,7 @@ export default function Footer() {
                     <div className="tw-flex tw-flex-col md:tw-flex-row tw-gap-4 tw-mb-[89.25px]">
                         <div className='md:tw-w-[45%]'>
                             <div className='tw-mb-4 tw-select-none' >
-                                <Image priority src={'/img/gamingwebsite/logo-desktop.png'} width={334} height={52} alt='clash-of-claws-logo' />
+                                <Image priority src={'/img/gamingwebsite/logo-desktop2.png'} width={334} height={52} alt='clash-of-claws-logo' />
                             </div>
                             {/* <div className='tw-text-sm'> A well-designed gaming header often incorporates elements such as game characters, iconic symbols, vibrant colors, and dynamic visuals .</div> */}
                         </div>
@@ -133,7 +133,7 @@ export default function Footer() {
                 
                 <div className='tw-flex tw-gap-4 md:tw-gap-8 tw-flex-col md:tw-flex-row'>
                     <div className='tw-flex tw-gap-4 md:tw-mb-8'>{socialMedia.map(i => (<Image className='tw-cursor-pointer tw-select-none' key={i.img} src={i.img} width={i.width} height={i.height} alt={i.img} />))}</div>
-                    <div>© Copyright 2023, All Rights Reserved by Claclaws</div>
+                    <div>© Copyright 2023, All Rights Reserved by Plush up</div>
                 </div>
             </div>
         </footer>

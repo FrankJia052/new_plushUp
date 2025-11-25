@@ -5,7 +5,7 @@ import { inter, lato } from "assets/fonts/custom"
 const Faq = () => {
     const list = [
         {
-            question: 'How can I win NFT prizes in your claw claw game?',
+            question: 'How can I win NFT prizes in your Plush up game?',
             answer: ' Win NFTs by mastering the claw claw game and grabbing exclusive digital collectibles.'
         },
         {
@@ -17,7 +17,7 @@ const Faq = () => {
             answer: 'We offer various rarity levels, from common to ultra-rare, making every win exciting.'
         },
         {
-            question: 'How can I access the claw claw game?',
+            question: 'How can I access the Plush up game?',
             answer: 'You can access our game through our website or Quest Store.'
         },
     ]

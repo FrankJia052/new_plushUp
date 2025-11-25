@@ -10,7 +10,7 @@ import { NextPageWithLayout, Prizes } from "types/gamingwebsite";
 import { ReactElement } from "react";
 import { getAllNewsArticles, getPostImage } from "graphqlApi";
 import moment from 'moment/moment'
-import BlogSection from "components/GamingWebsite/blog/BlogSection";
+// import BlogSection from "components/GamingWebsite/blog/BlogSection";
 import RewardReminder from "components/GamingWebsite/homepage/RewardReminder";
 
 type Props = {
@@ -78,7 +78,7 @@ const Home: NextPageWithLayout<Props> = ({ mainPosts, prizes }: Props) => {
           <Marquee haveBackground list={marquee} />
         </div>
       </div>
-      <BlogSection list={mainPosts} />
+      {/* <BlogSection list={mainPosts} /> */}
       <Section1 />
       <Section2 />
       <Marquee list={marquee}></Marquee>

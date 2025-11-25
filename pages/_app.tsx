@@ -61,7 +61,7 @@ function MyApp({ Component, pageProps }: AppPropsWithLayout) {
           <meta charSet="utf-8" />
           <meta name="viewport" content="width=device-width, initial-scale=1.0" />
           <meta name="google-site-verification" content="TGNqlwQWPS6oDQ_2VLBdf8MAFt5bEifHsDhPcLOhQiU" />
-          <title>Clash of the Claws</title>
+          <title>Plush up</title>
         </Head>
 
         <CookiesProvider>

@@ -14,7 +14,7 @@ import Image from "next/image"
 const MiddleCard = () => {
     SwiperCore.use([Navigation, Pagination, Scrollbar, A11y, EffectCoverflow]);
 
-    const SliderImages = [product1, product4, product2,product1, product4, product2]
+    const SliderImages = ['/img/gamingwebsite/product1.png', '/img/gamingwebsite/product2.png', '/img/gamingwebsite/product4.png','/img/gamingwebsite/product1.png', product4, '/img/gamingwebsite/product2.png']
 
 
 
@@ -64,7 +64,7 @@ const MiddleCard = () => {
                             {({ isActive }) => (
                                 <div className={`tw-transition-all tw-h-full ${isActive ? 'tw-scale-100' : 'tw-scale-100'}`}>
 
-                                    <Image src={i} width={400} alt="game-preview" className=" tw-bg-gradient-to-r  tw-from-[#9333EA] tw-via-[#3B82F6] tw-to-[#6EE7B7] tw-object-cover tw-h-full tw-rounded-md  tw-p-1 " />
+                                    <Image src={i} width={4000} height={1000} alt="game-preview" className=" tw-bg-gradient-to-r  tw-from-[#9333EA] tw-via-[#3B82F6] tw-to-[#6EE7B7] tw-object-cover tw-h-full tw-rounded-md  tw-p-1  tw-h-ful" />
                                 </div>
                             )}
                         </SwiperSlide>)}

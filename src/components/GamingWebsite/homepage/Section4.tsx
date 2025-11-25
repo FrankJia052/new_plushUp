@@ -6,7 +6,7 @@ import { Swiper, SwiperSlide } from "swiper/react";
 export default function Section4() {
     const list = [{
         name: 'John Muffins',
-        desc: 'Clash of The Claws is a fun and engaging virtual reality game that is sure to bring hours of entertainment. The game is set in a realistic 3D environment with realistic physics and real-life objects. The objective of the game is to use the claw to grab prizes from the machine. The game also has a scoring system, and players can compete for the highest score.',
+        desc: 'Plush up is a fun and engaging virtual reality game that is sure to bring hours of entertainment. The game is set in a realistic 3D environment with realistic physics and real-life objects. The objective of the game is to use the claw to grab prizes from the machine. The game also has a scoring system, and players can compete for the highest score.',
         image: '/img/gamingwebsite/keith/nice_lake.jpg'
     },
     {
@@ -16,7 +16,7 @@ export default function Section4() {
     },
     {
         name: 'Arlene McDaniels',
-        desc: 'I recently had the pleasure of trying out Clash of The Claws and I have to say that it was an incredibly immersive and engaging experience. The game itself is quite simple; you use a virtual claw to try and grab prizes from a virtual claw machine. The graphics are quite detailed. The controls are incredibly intuitive and it was easy to figure out how to use the claw to grab prizes.',
+        desc: 'I recently had the pleasure of trying out Plush up and I have to say that it was an incredibly immersive and engaging experience. The game itself is quite simple; you use a virtual claw to try and grab prizes from a virtual claw machine. The graphics are quite detailed. The controls are incredibly intuitive and it was easy to figure out how to use the claw to grab prizes.',
         image: '/img/gamingwebsite/keith/falls.jpg'
     }]
 

@@ -76,7 +76,7 @@ export default function Marquee({ list, haveBackground }: Props) {
             <div className="scrollingText">
                 {list.map((i, idx) => (
                     <>
-                        <ScrollingItem>                            
+                        <ScrollingItem key={idx}>                            
                             <Image key={idx} src={i.img} alt={`marquee-${idx}`} width={44.45} height={44.45} className="image"/>
                             <span className="tw-text-[37.039px] tw-font-[700] tw-uppercase tw-text-white tw-leading-[55px] tw-tracking-[1.482px] tw-h-[44.4px]">{i.text}</span>
                         </ScrollingItem>
@@ -86,7 +86,7 @@ export default function Marquee({ list, haveBackground }: Props) {
             <div className="scrollingText behindAnimation">
                 {list.map((i, idx) => (
                     <>
-                        <ScrollingItem>                            
+                        <ScrollingItem key={idx}>                            
                             <Image key={idx} src={i.img} alt={`marquee-${idx}`} width={44.45} height={44.45} className="image"/>
                             <span className="tw-text-[37.039px] tw-font-[700] tw-uppercase tw-text-white tw-leading-[55px] tw-tracking-[1.482px] tw-h-[44.4px]">{i.text}</span>
                         </ScrollingItem>

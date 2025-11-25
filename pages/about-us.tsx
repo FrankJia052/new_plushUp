@@ -102,17 +102,17 @@ const AboutUs = () => {
                 <Image priority alt="bg" src={md ? '/img/gamingwebsite/about-hero.png' : '/img/gamingwebsite/about-hero-mobile.png'} width={md ? 2792 : 1340} height={md ? 1036 : 1774} style={{ position: 'absolute', inset: '0', objectFit: 'cover' }} />
                 <div className="tw-z-10">
                     <div className={`${inter.className} tw-text-3xl md:tw-text-5xl tw-mb-4`}>About Us</div>
-                    <div className={`${lato.className} tw-text-sm`}>Let's claw Online!</div>
+                    <div className={`${lato.className} tw-text-sm`}>Let's Plush Online!</div>
                 </div>
             </div>
             <div className="tw-max-w-[850px] tw-m-auto md:tw-text-center tw-px-4 tw-pt-8 tw-pb-4 md:tw-pt-16 md:tw-pb-12 tw-text-white">
-                <div className={`${inter.className} tw-mb-8 md:tw-mb-12 tw-text-3xl md:tw-text-4xl`}>Clash of the Claws</div>
+                <div className={`${inter.className} tw-mb-8 md:tw-mb-12 tw-text-3xl md:tw-text-4xl`}>Plush up</div>
                 <div className="tw-flex tw-flex-col md:tw-flex-row tw-gap-4 md:tw-gap-12">
                     {features.map(i => (
                         <div key={i.desc} className="tw-flex tw-flex-row md:tw-flex-col tw-gap-4 tw-items-center">
                             <Avatar
                                 src={i.img}
-                                sx={theme => ({
+                                sx={(theme:any) => ({
                                     width: 50,
                                     height: 50,
                                     boxShadow: '0px 14px 10px 0px rgba(0, 0, 0, 0.25)',
@@ -160,7 +160,7 @@ const AboutUs = () => {
                                 <div>
                                     <Avatar
                                         src={i.img}
-                                        sx={theme => ({
+                                        sx={(theme:any) => ({
                                             width: 80,
                                             height: 80,
                                             margin: '0 auto 1rem auto',
@@ -190,9 +190,8 @@ const AboutUs = () => {
             <div className="tw-max-w-gaming tw-m-auto tw-px-4 tw-pt-[2rem] tw-pb-[7rem]">
                 <div className={`${inter.className} tw-text-3xl md:tw-text-4xl tw-pb-10 md:tw-text-center tw-text-white`}>Gameplay Demo</div>
                 <div className="tw-aspect-video tw-rounded-xl tw-relative  tw-bg-red-200 tw-p-[0.72rem] tw-mt-9 tw-bg-gradient-to-br tw-from-[#6EE7B2] tw-via-[#3B82F6] tw-to-[#9333EA]">
-                    {/* <iframe width="100%" height="100%"  src="https://www.youtube.com/embed/0y-NBlbsrcc?si=bXyXGrJy1JDNQG5Y&amp;controls=0" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"  ></iframe> */}
                     <iframe width="100%" height="100%" className="" src="https://www.youtube.com/embed/0y-NBlbsrcc?si=aqlV5_Fi2mNN6bHD" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"></iframe>
-                    <Image src={frame1} alt="framename"  className="tw-w-[calc(100%_-_40vw)] tw-absolute tw-bottom-[calc(90%-2.9%] tw-bottom-[-22px] tw-left-[47%] tw-translate-x-[-45%]"></Image>
+                 <Image src={frame1} alt="framename"  className="tw-w-[calc(100%_-_40vw)] tw-absolute tw-bottom-[calc(90%-2.9%] tw-bottom-[-22px] tw-left-[47%] tw-translate-x-[-45%]"></Image>
                     <Image src={frame3} alt="frameborder" className="tw-absolute tw-top-[50%] tw-translate-y-[-50%] tw-left-[-1px] tw-w-3"></Image>
                     <Image src={frame3} alt="frameborder" className="tw-absolute tw-top-[50%] tw-translate-y-[-50%] tw-right-[0%] tw-w-3"></Image>
 

@@ -9,21 +9,21 @@ import { gamingGradient } from "utils/color";
 export default function Section1() {
     const list = [
         {
-            img: '/img/gamingwebsite/image-preview.png'
+            img: '/img/gamingwebsite/image-preview111.png'
         },
         {
-            img: '/img/gamingwebsite/image-preview-2.png'
+            img: '/img/gamingwebsite/image-preview-222.png'
         },
         {
-            img: '/img/gamingwebsite/image-preview-3.png'
+            img: '/img/gamingwebsite/image-preview-333.png'
         },
         {
-            img: '/img/gamingwebsite/image-preview.png'
+            img: '/img/gamingwebsite/image-preview111.png'
         }
     ]
 
     return (
-        <div className="tw-px-4 md:tw-px-0 tw-pt-8 tw-pb-8">
+        <div className="tw-px-4 md:tw-px-0 tw-pt-[140px] tw-pb-8">
             <div className={`tw-max-w-[718px] tw-m-auto tw-mb-2 ${inter.className} tw-uppercase tw-text-3xl md:tw-text-5xl tw-text-white tw-text-center`}>
                 choose your <br /> <GradientText gradientColor={gamingGradient}>favorite</GradientText> game
             </div>

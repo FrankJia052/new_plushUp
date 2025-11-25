@@ -79,10 +79,10 @@ export default function Header({ stickyDefault, isFullWidth }: Props) {
             name: 'NFTs',
             url: '/nft'
         },
-        {
-            name: 'BLOG',
-            url: '/blog'
-        },
+        // {
+        //     name: 'BLOG',
+        //     url: '/blog'
+        // },
         {
             name: 'ABOUT',
             url: '/about-us'
@@ -138,9 +138,9 @@ export default function Header({ stickyDefault, isFullWidth }: Props) {
             <div ref={ref} className={`tw-absolute tw-top-0 tw-left-0 tw-right-0 tw-h-16 -tw-z-10`} />
             <header className={`tw-z-50 tw-fixed tw-left-0 tw-right-0 tw-transition-all tw-duration-300 tw-bg-opacity-90 ${stickyDefault ? 'tw-bg-black' : ''} ${entry?.isIntersecting && !stickyDefault ? '' : 'tw-bg-black'}`}>
                 <div className={`${!isFullWidth && 'tw-max-w-gaming'} tw-w-full tw-m-auto tw-px-4 ${entry?.isIntersecting && !stickyDefault && !isFullWidth ? 'tw-py-8' : 'tw-py-4'} tw-transition-all tw-flex tw-justify-between tw-items-center tw-gap-8`}>
-                    <div className="tw-hidden md:tw-block tw-select-none">
+                    <div className="tw-hidden md:tw-block tw-select-none ">
                         <Link href="/">
-                            {isFullWidth ? <Image priority src={'/img/gamingwebsite/logo-mobile.png'} width={46} height={52} alt='clash-of-claws-logo' /> : <Image priority src={'/img/gamingwebsite/logo-desktop.png'} width={334} height={52} alt='clash-of-claws-logo' />}
+                            {isFullWidth ? <Image priority src={'/img/gamingwebsite/logo-mobile.png'} width={36} height={32} alt='clash-of-claws-logo' /> : <Image priority src={'/img/gamingwebsite/logo-desktop2.png'} width={204} height={52} alt='clash-of-claws-logo' />}
                         </Link>
                     </div>
                     <div className="tw-block md:tw-hidden tw-select-none">
